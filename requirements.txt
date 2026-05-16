@@ -1,0 +1,6 @@
+# AI Agent Demo - Minimal dependencies
+# All core functionality uses Python standard library only
+# No pip install required for basic operation
+#
+# Optional: for better token counting accuracy
+# tiktoken>=0.5.0
